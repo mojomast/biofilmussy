@@ -1,0 +1,21 @@
+[
+  {
+    "surface_id": "counter",
+    "residue": "crumbs",
+    "raw_animal_food": false,
+    "ready_to_eat": false,
+    "moisture_minutes_added": 0,
+    "transfer_to": [],
+    "cleanup": {
+      "action": "dry wipe",
+      "shear_level": 1,
+      "sanitizer": false,
+      "contact_time_seconds": 0,
+      "required_contact_seconds": 0,
+      "kept_wet": false,
+      "dried_minutes": 120,
+      "airflow": true
+    },
+    "safety_flags": []
+  }
+]

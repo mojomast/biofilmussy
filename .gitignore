@@ -1,0 +1,5 @@
+/target/
+*.tmp
+.biofilm/
+BIOFILM-REPORT.md
+.DS_Store

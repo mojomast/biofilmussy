@@ -1,0 +1,23 @@
+name: "Biofilm Kitchen Hygiene Report"
+description: "Generate a microbial surface ecology report from kitchen hygiene JSON fixtures."
+author: "mojomast"
+inputs:
+  input:
+    description: "Directory containing surfaces.json and events.json, or a biofilm-plan.json file"
+    required: false
+    default: ".biofilm"
+  output:
+    description: "Markdown report path to write"
+    required: false
+    default: "BIOFILM-REPORT.md"
+runs:
+  using: "composite"
+  steps:
+    - name: Install Rust stable
+      uses: dtolnay/rust-toolchain@stable
+    - name: Build Biofilm binary
+      shell: bash
+      run: cargo build --release --manifest-path "$GITHUB_ACTION_PATH/Cargo.toml"
+    - name: Run Biofilm report
+      shell: bash
+      run: "$GITHUB_ACTION_PATH/target/release/biofilmussy --input '${{ inputs.input }}' --output '${{ inputs.output }}'"

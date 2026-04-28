@@ -1,0 +1,64 @@
+[
+  {
+    "id": "board",
+    "name": "Scarred cutting board",
+    "object_type": "cutting_board",
+    "material": "plastic",
+    "roughness": "grooved",
+    "food_contact": true,
+    "dishwasher_safe": true,
+    "heat_safe": false,
+    "sanitizer_safe": true,
+    "moisture": {
+      "drying_speed": "moderate",
+      "enclosed": false,
+      "ventilation": true,
+      "standing_water": false,
+      "observed_damp_minutes": 45
+    },
+    "contacts": [
+      "sponge"
+    ]
+  },
+  {
+    "id": "sponge",
+    "name": "Sink sponge",
+    "object_type": "sponge",
+    "material": "cellulose",
+    "roughness": "porous",
+    "food_contact": false,
+    "dishwasher_safe": false,
+    "heat_safe": false,
+    "sanitizer_safe": true,
+    "moisture": {
+      "drying_speed": "stays_damp",
+      "enclosed": false,
+      "ventilation": false,
+      "standing_water": true,
+      "observed_damp_minutes": 480
+    },
+    "contacts": [
+      "counter",
+      "plate"
+    ]
+  },
+  {
+    "id": "plate",
+    "name": "Ready-food plate",
+    "object_type": "plate",
+    "material": "ceramic",
+    "roughness": "smooth",
+    "food_contact": true,
+    "dishwasher_safe": true,
+    "heat_safe": true,
+    "sanitizer_safe": true,
+    "moisture": {
+      "drying_speed": "fast",
+      "enclosed": false,
+      "ventilation": true,
+      "standing_water": false,
+      "observed_damp_minutes": 5
+    },
+    "contacts": []
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "id": "counter",
+    "name": "Dry crumb counter",
+    "object_type": "counter",
+    "material": "sealed stone",
+    "roughness": "smooth",
+    "food_contact": true,
+    "dishwasher_safe": false,
+    "heat_safe": false,
+    "sanitizer_safe": true,
+    "moisture": {
+      "drying_speed": "fast",
+      "enclosed": false,
+      "ventilation": true,
+      "standing_water": false,
+      "observed_damp_minutes": 0
+    },
+    "contacts": []
+  }
+]

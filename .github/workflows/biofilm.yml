@@ -1,0 +1,20 @@
+name: Biofilm Report
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".biofilm/**"
+      - "biofilm-plan.json"
+jobs:
+  biofilm:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./
+        with:
+          input: .biofilm
+          output: BIOFILM-REPORT.md
+      - uses: actions/upload-artifact@v4
+        with:
+          name: biofilm-report
+          path: BIOFILM-REPORT.md

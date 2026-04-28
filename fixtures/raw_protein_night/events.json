@@ -1,0 +1,45 @@
+[
+  {
+    "surface_id": "board",
+    "residue": "raw poultry protein",
+    "raw_animal_food": true,
+    "ready_to_eat": false,
+    "moisture_minutes_added": 30,
+    "transfer_to": [
+      "sponge"
+    ],
+    "cleanup": {
+      "action": "spray and immediate wipe",
+      "shear_level": 1,
+      "sanitizer": true,
+      "contact_time_seconds": 10,
+      "required_contact_seconds": 60,
+      "kept_wet": false,
+      "dried_minutes": 5,
+      "airflow": true
+    },
+    "safety_flags": []
+  },
+  {
+    "surface_id": "sponge",
+    "residue": "raw poultry diluted residue",
+    "raw_animal_food": true,
+    "ready_to_eat": false,
+    "moisture_minutes_added": 120,
+    "transfer_to": [
+      "plate"
+    ],
+    "cleanup": null,
+    "safety_flags": []
+  },
+  {
+    "surface_id": "plate",
+    "residue": "ready salad",
+    "raw_animal_food": false,
+    "ready_to_eat": true,
+    "moisture_minutes_added": 0,
+    "transfer_to": [],
+    "cleanup": null,
+    "safety_flags": []
+  }
+]
